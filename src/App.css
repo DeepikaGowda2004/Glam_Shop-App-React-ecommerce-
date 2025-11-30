@@ -1,0 +1,573 @@
+/* src/App.css (Same as before, ensuring it's included for a beautiful page) */
+
+/* --- Global Styles --- */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-content {
+    padding: 20px;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nav-brand {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ff69b4; /* Pink/Beauty color */
+    cursor: pointer;
+}
+
+.nav-links span {
+    margin-left: 25px;
+    cursor: pointer;
+    color: #555;
+    transition: color 0.3s;
+}
+
+.nav-links span:hover {
+    color: #ff69b4;
+}
+
+.nav-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-search input {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.cart-link {
+    font-weight: bold;
+}
+
+.logout-btn {
+    background-color: #f44336;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #cc0000;
+}
+
+
+/* src/App.css */
+
+/* --- GENERAL LAYOUT --- */
+.app-container {
+    
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.page-content {
+    flex-grow: 1;
+    width: 100%;
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.auth-page-container {
+   
+    margin: auto; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-page {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 100%;
+}
+
+.auth-page h3 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.auth-form input:focus {
+    border-color: palevioletred;
+    outline: none;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: palevioletred
+    ;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.auth-btn:hover {
+    background-color: #0056b3;
+}
+
+.toggle-auth {
+    margin-top: 10px;
+    font-size: 0.95em;
+    color: #666;
+}
+
+.toggle-auth span {
+    color: #007bff;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.auth-page {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px; 
+}
+
+.auth-page h3 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+
+.auth-form input:focus {
+    border-color: #ef22eb;
+    outline: none;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: pink;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.auth-btn:hover {
+    background-color: rgb(156, 7, 32);
+}
+
+.toggle-auth {
+    margin-top: 10px;
+    font-size: 0.95em;
+    color: #666;
+}
+
+.toggle-auth span {
+    color: palevioletred;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+}
+/* --- Home Page --- */
+
+
+/* 1. Hero Carousel */
+.hero-carousel {
+    height: 580px;
+    width:100%;
+    background-size: cover;
+    background-position: center;
+    background-color: #ffc8d5; 
+    border-radius: 12px;
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+    /* subtle movement animation */
+    animation: heroZoom 30s infinite alternate; 
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.35); /* Dark overlay for text readability */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-overlay h1 {
+    font-size: 3.5em;
+    font-weight: 900;
+    margin-bottom: 10px;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.hero-overlay p {
+    font-size: 1.5em;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+/* 2. Featured Products Section */
+.featured-products h2 {
+    font-size: 2em;
+    color: #ff69b4;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.section-description {
+    text-align: center;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+/* 3. Hover Effect */
+.hover-lift {
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px); /* Lifts the card */
+    box-shadow: 0 15px 30px rgba(255, 105, 180, 0.3); /* Pink shadow for glam effect */
+}
+
+/* 4. Animation Keyframes */
+@keyframes heroZoom {
+    from {
+        background-size: 100% 100%;
+    }
+    to {
+        background-size: 105% 105%;
+    }
+}
+
+/* 5. Entrance Animations for Text */
+.animated-title {
+    animation: fadeInDown 1s ease-out;
+}
+
+.animated-subtitle {
+    animation: fadeInUp 1.2s ease-out;
+}
+
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ./* --- PRODUCTS PAGE LAYOUT --- */
+.products-page {
+    padding: 40px 20px;
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+/* --- GRID CONTAINER --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* --- INDIVIDUAL PRODUCT CARD STYLING --- */
+.product-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* --- IMAGE STYLING --- */
+.product-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* --- INFO & BUTTONS --- */
+.product-name {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    color: #e91e63;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.add-to-cart-btn {
+    background-color: #f06292;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #e91e63;
+}
+/* --- Cart Page --- */
+.cart-page h2 {
+    color: #ff69b4;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cart-item {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.cart-item-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 15px;
+}
+
+.cart-item-details {
+    flex-grow: 1;
+}
+
+.cart-item-details h4 {
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.remove-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cart-summary {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    border-top: 3px solid #ff69b4;
+    text-align: right;
+}
+
+.buy-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: #218838;
+}
+
+.empty-cart-message {
+    text-align: center;
+    padding: 50px;
+    font-size: 1.2em;
+    color: #999;
+}
+
+/* --- Payment Modal (QR) --- */
+.payment-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    text-align: center;
+    width: 300px;
+}
+
+.dummy-qr-code {
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    /* Simulate a QR code */
+    background-image: url("data:image/png;base64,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");
+    border: 5px solid black;
+}
+
+.qr-message {
+    font-size: 0.8em;
+    color: #f44336;
+    margin-bottom: 15px;
+}
+
+.close-btn {
+    background-color: #999;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 850px) {
+    /* Navbar: Stack links and search vertically */
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .nav-links span {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+
+    .nav-search {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .nav-search input {
+        flex-grow: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Hero: Reduce height on small screens */
+    .hero-carousel {
+        height: 350px; 
+    }
+
+    .hero-overlay h1 {
+        font-size: 2em;
+    }
+
+    .hero-overlay p {
+        font-size: 1.1em;
+    }
+    
+    /* Auth Form: Make it full width on small screens */
+    .auth-form {
+        width: 90%;
+        margin: 10px;
+    }
+}
